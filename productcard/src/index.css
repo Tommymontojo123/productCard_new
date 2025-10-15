@@ -1,0 +1,52 @@
+body {
+  background-image: url("./public/back.jpg");
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin: 0px;
+}
+.product {
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-evenly;
+  width: 100%;
+}
+.box {
+  border-radius: 20px;
+  background-color: white;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 530px;
+  width: 400px;
+}
+.img {
+  margin-bottom: 20px;
+  border-radius: 20px;
+  width: 350px;
+  height: 350px;
+}
+.icon {
+  width: 40px;
+  height: 40px;
+}
+.info {
+  padding-left: 24px;
+}
+.prodetails {
+  width: 100%;
+  display: flex;
+}
+.info h3 {
+  margin: 0px
+}
+.info h4 {
+  margin-top: 13px;
+  margin-bottom: 13px;
+  color: gray;
+}
+.icon {
+  margin-left: 115px;
+}
